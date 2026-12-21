@@ -1,0 +1,4 @@
+*.app
+*.zip
+.claude/
+.DS_Store
